@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">GhostSens</string>
+    <string name="nav_analyzer">Vision</string>
+    <string name="nav_ghost">Ghost &amp; GT</string>
+    <string name="nav_coach">Sensei AI</string>
+    <string name="nav_loadouts">Loadouts</string>
+    <string name="action_copy_all">Copy All</string>
+    <string name="action_launch_bgmi_hud">Ghost HUD + BGMI</string>
+    <string name="error_bgmi_not_installed">BGMI is not installed on this device. Sensitivity copied &amp; Ghost HUD ready.</string>
+</resources>

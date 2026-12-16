@@ -1,0 +1,6 @@
+{
+  "name": "GhostSens",
+  "description": "AI-powered BGMI sensitivity analyzer and Ghost Mode tactical aim & recoil coach.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
